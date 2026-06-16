@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Velour Voyages</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">Velour Voyages</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#destinations">Destinations</a></li>
+      <li><a href="#packages">Packages</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">&#9776;</button>
+  </nav>
+
+  <!-- ===== HERO / SLIDER ===== -->
+  <section class="hero" id="home">
+    <div class="slider" id="slider">
+
+      <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1400')">
+        <div class="slide-content">
+          <span class="slide-tag">Featured Destination</span>
+          <h1>The Swiss Alps</h1>
+          <p>Snow-capped peaks and crystal lakes await you.</p>
+          <a href="#packages" class="btn-primary">Explore Packages</a>
+        </div>
+      </div>
+
+      <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1400')">
+        <div class="slide-content">
+          <span class="slide-tag">Beach Paradise</span>
+          <h1>Maldives Escape</h1>
+          <p>Turquoise waters and overwater bungalows.</p>
+          <a href="#packages" class="btn-primary">Explore Packages</a>
+        </div>
+      </div>
+
+      <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1513581166391-887a96ddeafd?w=1400')">
+        <div class="slide-content">
+          <span class="slide-tag">Cultural Journey</span>
+          <h1>Kyoto, Japan</h1>
+          <p>Ancient temples, cherry blossoms, and serenity.</p>
+          <a href="#packages" class="btn-primary">Explore Packages</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="slider-dots" id="sliderDots">
+      <span class="dot active" onclick="goToSlide(0)"></span>
+      <span class="dot" onclick="goToSlide(1)"></span>
+      <span class="dot" onclick="goToSlide(2)"></span>
+    </div>
+
+    <div class="stats-bar">
+      <div class="stat">
+        <span class="counter" data-target="500">0</span><span>+</span>
+        <p>Destinations</p>
+      </div>
+      <div class="stat">
+        <span class="counter" data-target="10000">0</span><span>+</span>
+        <p>Happy Travelers</p>
+      </div>
+      <div class="stat">
+        <span class="counter" data-target="15">0</span><span>+</span>
+        <p>Years Experience</p>
+      </div>
+      <div class="stat">
+        <span class="counter" data-target="98">0</span><span>+</span>
+        <p>% Satisfaction</p>
+      </div>
+    </div>
+
+    <button class="arrow arrow-left" onclick="changeSlide(-1)">&#10094;</button>
+    <button class="arrow arrow-right" onclick="changeSlide(1)">&#10095;</button>
+  </section>
+
+  <!-- ===== DESTINATIONS ===== -->
+  <section class="section" id="destinations">
+    <div class="section-header">
+      <span class="section-tag">Where to go</span>
+      <h2>Top Destinations</h2>
+      <p>Handpicked places that will leave you breathless.</p>
+    </div>
+    <div class="cards-grid">
+
+      <div class="card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600" alt="Paris" />
+        <div class="card-body">
+          <h3>Paris, France</h3>
+          <p>The city of lights, love, and the iconic Eiffel Tower.</p>
+          <span class="tag">Europe</span>
+        </div>
+      </div>
+
+      <div class="card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1477587458883-47145ed94245?w=600" alt="Rajasthan" />
+        <div class="card-body">
+          <h3>Rajasthan, India</h3>
+          <p>Royal palaces, vibrant culture, and golden deserts.</p>
+          <span class="tag">Asia</span>
+        </div>
+      </div>
+
+      <div class="card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=600" alt="Santorini" />
+        <div class="card-body">
+          <h3>Santorini, Greece</h3>
+          <p>White-washed houses, blue domes, and sunsets to die for.</p>
+          <span class="tag">Europe</span>
+        </div>
+      </div>
+
+      <div class="card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=600" alt="Rome" />
+        <div class="card-body">
+          <h3>Rome, Italy</h3>
+          <p>Walk through millennia of history and incredible food.</p>
+          <span class="tag">Europe</span>
+        </div>
+      </div>
+
+      <div class="card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600" alt="Dubai" />
+        <div class="card-body">
+          <h3>Dubai, UAE</h3>
+          <p>Futuristic skylines, luxury malls, and desert adventures.</p>
+          <span class="tag">Middle East</span>
+        </div>
+      </div>
+
+      <div class="card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=600" alt="Rio" />
+        <div class="card-body">
+          <h3>Rio de Janeiro</h3>
+          <p>Samba, beaches, and the iconic Christ the Redeemer.</p>
+          <span class="tag">South America</span>
+        </div>
+      </div>
+
+      <div class="card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1555400038-63f5ba517a47?w=600" alt="Bali" />
+        <div class="card-body">
+          <h3>Bali, Indonesia</h3>
+          <p>Lush rice terraces, temples, and vibrant nightlife.</p>
+          <span class="tag">Asia</span>
+        </div>
+      </div>
+
+      <div class="card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1469521669194-babb45599def?w=600" alt="New Zealand" />
+        <div class="card-body">
+          <h3>New Zealand</h3>
+          <p>Dramatic fjords, adventure sports, and pure nature.</p>
+          <span class="tag">Oceania</span>
+        </div>
+      </div>
+
+      <div class="card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1548013146-72479768bada?w=600" alt="Morocco" />
+        <div class="card-body">
+          <h3>Marrakech, Morocco</h3>
+          <p>Spice markets, riads, and the magic of the Medina.</p>
+          <span class="tag">Africa</span>
+        </div>
+      </div>
+
+      <div class="card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=600" alt="Maldives" />
+        <div class="card-body">
+          <h3>Maldives</h3>
+          <p>Overwater bungalows and the clearest ocean on earth.</p>
+          <span class="tag">Asia</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== TOUR PACKAGES ===== -->
+  <section class="section section-dark" id="packages">
+    <div class="section-header">
+      <span class="section-tag">What we offer</span>
+      <h2>Tour Packages</h2>
+      <p>Choose the perfect trip for your budget and dream.</p>
+    </div>
+    <div class="packages-grid">
+
+      <div class="package-card">
+        <div class="package-badge">Budget</div>
+        <h3>Explorer Pack</h3>
+        <div class="price">₹29,999 <span>/ person</span></div>
+        <ul class="package-features">
+          <li>✔ 5 Days / 4 Nights</li>
+          <li>✔ Budget Hotel Stay</li>
+          <li>✔ Breakfast Included</li>
+          <li>✔ Group Tour Guide</li>
+          <li>✗ Flight Included</li>
+        </ul>
+        <a href="#contact" class="btn-primary">Book Now</a>
+      </div>
+
+      <div class="package-card featured-package">
+        <div class="package-badge popular">Most Popular</div>
+        <h3>Adventure Pack</h3>
+        <div class="price">₹59,999 <span>/ person</span></div>
+        <ul class="package-features">
+          <li>✔ 7 Days / 6 Nights</li>
+          <li>✔ 3-Star Hotel Stay</li>
+          <li>✔ All Meals Included</li>
+          <li>✔ Private Tour Guide</li>
+          <li>✔ Flight Included</li>
+        </ul>
+        <a href="#contact" class="btn-primary">Book Now</a>
+      </div>
+
+      <div class="package-card">
+        <div class="package-badge">Premium</div>
+        <h3>Luxury Pack</h3>
+        <div class="price">₹1,19,999 <span>/ person</span></div>
+        <ul class="package-features">
+          <li>✔ 10 Days / 9 Nights</li>
+          <li>✔ 5-Star Resort Stay</li>
+          <li>✔ All Meals + Spa</li>
+          <li>✔ Dedicated Concierge</li>
+          <li>✔ Business Class Flight</li>
+        </ul>
+        <a href="#contact" class="btn-primary">Book Now</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== CONTACT / BOOKING FORM ===== -->
+  <section class="section" id="contact">
+    <div class="section-header">
+      <span class="section-tag">Get in touch</span>
+      <h2>Book Your Trip</h2>
+      <p>Fill in your details and we'll plan your dream vacation.</p>
+    </div>
+    <div class="contact-wrapper">
+      <form class="booking-form" id="bookingForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Anya sharma" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="you@example.com" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="destination">Destination</label>
+            <select id="destination" required>
+              <option value="">Select a destination</option>
+              <option>Paris, France</option>
+              <option>Rajasthan, India</option>
+              <option>Santorini, Greece</option>
+              <option>Rome, Italy</option>
+              <option>Dubai, UAE</option>
+              <option>Rio de Janeiro</option>
+              <option>Bali, Indonesia</option>
+              <option>New Zealand</option>
+              <option>Marrakech, Morocco</option>
+              <option>Maldives</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="package">Package</label>
+            <select id="package" required>
+              <option value="">Select a package</option>
+              <option>Explorer Pack</option>
+              <option>Adventure Pack</option>
+              <option>Luxury Pack</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="date">Travel Date</label>
+            <input type="date" id="date" required />
+          </div>
+          <div class="form-group">
+            <label for="travellers">No. of Travellers</label>
+            <input type="number" id="travellers" placeholder="2" min="1" required />
+          </div>
+        </div>
+        <div class="form-group full-width">
+          <label for="message">Special Requests</label>
+          <textarea id="message" rows="4" placeholder="Any preferences, dietary needs, etc."></textarea>
+        </div>
+        <button type="submit" class="btn-primary btn-full">Send Booking Request</button>
+        <p class="form-success" id="formSuccess">🎉 Your booking request has been sent! We'll contact you soon.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="nav-logo">Velour Voyages</span>
+        <p>Your journey begins with us. Explore the world, one destination at a time.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#packages">Packages</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p>📍 Vizianagaram, Andhra Pradesh</p>
+        <p>📞 +91 98765 43210</p>
+        <p>✉️ hello@VelourVoyages.travel</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Velour Voyages. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Popup Modal -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose">&#10005;</button>
+      <img id="modalImg" src="" alt="" />
+      <div class="modal-content">
+        <span class="modal-tag" id="modalTag"></span>
+        <h2 id="modalTitle"></h2>
+        <p id="modalDesc"></p>
+        <div class="modal-reviews">
+          <h4>Traveller Reviews</h4>
+          <div class="reviews-list" id="reviewsList"></div>
+        </div>
+        <a href="#contact" class="btn-primary" id="modalBtn">Book This Trip</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
